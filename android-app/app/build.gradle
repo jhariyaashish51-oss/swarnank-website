@@ -1,0 +1,17 @@
+plugins { id 'com.android.application' }
+android {
+  namespace 'com.swarnank.app'
+  compileSdk 34
+  defaultConfig {
+    applicationId 'com.swarnank.app'
+    minSdk 21
+    targetSdk 34
+    versionCode 1
+    versionName '1.0'
+    manifestPlaceholders = [hostName: 'swarnank.com', defaultUrl: 'https://swarnank.com/?source=app', launcherName: 'Swarnank']
+  }
+  signingConfigs { release { storeFile file(System.getenv('KS_FILE')); storePassword System.getenv('KS_PASS'); keyAlias 'swarnank'; keyPassword System.getenv('KS_PASS') } }
+  buildTypes { release { minifyEnabled false; signingConfig signingConfigs.release } }
+  compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}
+dependencies { implementation 'com.google.androidbrowserhelper:androidbrowserhelper:2.5.0' }
