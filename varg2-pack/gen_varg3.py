@@ -2,6 +2,7 @@ import json,os,sys,re,collections
 d,out=sys.argv[1],sys.argv[2]
 DEV=re.compile('[ऀ-ॿ]')
 SEC=[(20,'Child Development & Pedagogy'),(15,'Hindi'),(15,'English'),(15,'Mathematics'),(20,'EVS / Science'),(15,'Social Science')]
+SUBJ={'v3mock':None,'v3cdp':'Child Development & Pedagogy','v3hin':'Hindi','v3eng':'English','v3mat':'Mathematics','v3sci':'EVS / Science','v3sst':'Social Science'}
 def sec_of(i):
     n=0
     for k,name in SEC:
@@ -19,17 +20,20 @@ def conv(t):
         if hi and en: x['text_hi']=hi; x['options_hi']=ohi
         sol=(q.get('solution') or '').strip()
         if sol: x['explanation_hi' if DEV.search(sol) else 'explanation']=sol
-        if mock and len(t['questions'])==100: x['subject']=sec_of(i)
+        if t['subject']=='v3mock' and len(t['questions'])==100: x['subject']=sec_of(i)
         qs.append(x); ak.append({'q':i,'answer':a,'subject':x.get('subject')})
     th,te=t['title_hi'].strip(),(t.get('title_en') or '').strip()
+    nm=SUBJ.get(t['subject'])
     if mock:
-        n=int(re.findall(r'\d+',te or th)[0]); title=f"Varg-3 · Full Mock Test {n:02d}"; pt='mock'; subj=None
+        n=int(re.findall(r'\d+',te or th)[0]); pt='mock'; subj=nm
+        title=f"Varg-3 · Full Mock Test {n:02d}" if nm is None else f"Varg-3 {nm} · Full Mock Test {n:02d}"
     else:
-        title=f"Varg-3 CDP · {th}"+(f" ({te})" if te else ''); pt='topic'; subj='Child Development & Pedagogy'
+        title=f"Varg-3 {nm} · {th}"+(f" ({te})" if te and te!=th else ''); pt='topic'; subj=nm
     return {'title':title[:200],'paper_type':pt,'subject':subj,'stage':None,'duration_minutes':int(t.get('duration_minutes') or 30),
             'marks_per_question':t.get('marks_per_question') or 1,'negative_marks':t.get('negative_marking') or 0,'questions':qs,'answer_key':ak}
 tests=[json.load(open(os.path.join(d,f))) for f in sorted(os.listdir(d))]
-papers=[conv(t) for t in sorted(tests,key=lambda t:(t['kind']!='mock',t['order']))]
+ORD=list(SUBJ)
+papers=[conv(t) for t in sorted(tests,key=lambda t:(t['kind']!='mock',ORD.index(t['subject']),t['order']))]
 assert len({p['title'] for p in papers})==len(papers)
 series={'course_id':'fe85103a-c0df-4cdd-a8e2-ba73264ee84b','title':'MPESB Primary Teacher Varg 3 Test Series 2027'}
 path=f"{out}/07-varg3-primary-teacher.json"
