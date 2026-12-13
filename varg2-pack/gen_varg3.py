@@ -1,0 +1,37 @@
+import json,os,sys,re,collections
+d,out=sys.argv[1],sys.argv[2]
+DEV=re.compile('[ऀ-ॿ]')
+SEC=[(20,'Child Development & Pedagogy'),(15,'Hindi'),(15,'English'),(15,'Mathematics'),(20,'EVS / Science'),(15,'Social Science')]
+def sec_of(i):
+    n=0
+    for k,name in SEC:
+        n+=k
+        if i<=n: return name
+    return None
+def conv(t):
+    mock=t['kind']=='mock'; qs=[];ak=[]
+    for i,q in enumerate(t['questions'],1):
+        hi=(q.get('q_hi') or '').strip(); en=(q.get('q_en') or '').strip()
+        ohi=[(o.get('hi') or o.get('en') or '').strip() for o in q['options']]
+        oen=[(o.get('en') or o.get('hi') or '').strip() for o in q['options']]
+        a='ABCD'[int(q['answer'])-1]
+        x={'q':i,'text':en or hi,'options':oen if en else ohi,'answer':a}
+        if hi and en: x['text_hi']=hi; x['options_hi']=ohi
+        sol=(q.get('solution') or '').strip()
+        if sol: x['explanation_hi' if DEV.search(sol) else 'explanation']=sol
+        if mock and len(t['questions'])==100: x['subject']=sec_of(i)
+        qs.append(x); ak.append({'q':i,'answer':a,'subject':x.get('subject')})
+    th,te=t['title_hi'].strip(),(t.get('title_en') or '').strip()
+    if mock:
+        n=int(re.findall(r'\d+',te or th)[0]); title=f"Varg-3 · Full Mock Test {n:02d}"; pt='mock'; subj=None
+    else:
+        title=f"Varg-3 CDP · {th}"+(f" ({te})" if te else ''); pt='topic'; subj='Child Development & Pedagogy'
+    return {'title':title[:200],'paper_type':pt,'subject':subj,'stage':None,'duration_minutes':int(t.get('duration_minutes') or 30),
+            'marks_per_question':t.get('marks_per_question') or 1,'negative_marks':t.get('negative_marking') or 0,'questions':qs,'answer_key':ak}
+tests=[json.load(open(os.path.join(d,f))) for f in sorted(os.listdir(d))]
+papers=[conv(t) for t in sorted(tests,key=lambda t:(t['kind']!='mock',t['order']))]
+assert len({p['title'] for p in papers})==len(papers)
+series={'course_id':'fe85103a-c0df-4cdd-a8e2-ba73264ee84b','title':'MPESB Primary Teacher Varg 3 Test Series 2027'}
+path=f"{out}/07-varg3-primary-teacher.json"
+json.dump({'format':'swarnank-test-pack-1','series':series,'papers':papers},open(path,'w'),ensure_ascii=False,separators=(',',':'))
+print(os.path.basename(path),dict(collections.Counter(p['paper_type'] for p in papers)),sum(len(p['questions']) for p in papers),os.path.getsize(path)//1024,'KB')

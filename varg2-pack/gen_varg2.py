@@ -7,7 +7,7 @@ SERIES={
  'maths':({'course_id':'8dc15b02-df1a-405d-948c-bafe06301e77','title':'MPESB Madhyamik Shikshak — Mathematics Test Series 2027'},'Maths (Full Paper)','Mathematics'),
  'science':({'course_id':'fc80f408-4a76-4dc9-a951-da5b668103c8','title':'MPESB Madhyamik Shikshak — Science Test Series 2027'},'Science (Full Paper)','Science'),
  'sst':({'course_id':'b2060242-156f-4534-947e-d169c8faa36a','title':'MPESB Madhyamik Shikshak — Social Science Test Series 2027'},'Social Science (Full Paper)','Social Science'),
- 'sanskrit':({'title':'MPESB Madhyamik Shikshak — Sanskrit Test Series 2027','description':'माध्यमिक शिक्षक (संस्कृत) — 2027. Is series me: Sanskrit ke unit-wise topic tests, sectional tests aur Child Development & Pedagogy (CDP) ke tests. Har test me 25 naye sawal, har sawal ka hal.'},'Sanskrit (Full Paper)','Sanskrit'),
+ 'sanskrit':({'course_id':'8a333ae5-2078-443d-b994-7a5a0fc1f059','title':'MPESB Madhyamik Shikshak Varg 2 — Sanskrit Test Series 2027','description':'माध्यमिक शिक्षक (संस्कृत) — 2027. Is series me: Sanskrit ke unit-wise topic tests, sectional tests aur Child Development & Pedagogy (CDP) ke tests. Har test me 25 naye sawal, har sawal ka hal.'},'Sanskrit (Full Paper)','Sanskrit'),
 }
 NAME={'cdp':'Child Development & Pedagogy','hindi':'Hindi','english':'English','maths':'Mathematics','science':'Science','sst':'Social Science','sanskrit':'Sanskrit'}
 tests=[json.load(open(os.path.join(d,f))) for f in sorted(os.listdir(d))]
@@ -33,7 +33,7 @@ def conv(t,stage,ptype):
     else:
         m=re.findall(r'\d+',te or th); n=int(m[0]) if m else int(t['order'])
         title=f"Varg-2 {nm} · Full Mock Test {n:02d}"
-    return {'title':title[:200],'paper_type':ptype,'subject':nm,'stage':stage,'duration_minutes':int(t.get('duration_minutes') or (120 if ptype=='mock' else 30)),
+    return {'title':title[:200],'paper_type':ptype,'subject':None if ptype=='mock' else nm,'stage':stage,'duration_minutes':int(t.get('duration_minutes') or (120 if ptype=='mock' else 30)),
             'marks_per_question':t.get('marks_per_question') or 1,'negative_marks':t.get('negative_marking') or 0,'questions':qs,'answer_key':ak}
 TYPE={'subtopic':'topic','sectional':'sectional','mock':'mock'}
 cdp=[t for t in tests if t['subject']=='cdp']
