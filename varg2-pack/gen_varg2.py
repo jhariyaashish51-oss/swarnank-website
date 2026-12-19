@@ -22,7 +22,7 @@ def conv(t,stage,ptype):
         if hi and en: x['text_hi']=hi; x['options_hi']=ohi
         sol=(q.get('solution') or '').strip()
         if sol: x['explanation_hi' if DEV.search(sol) else 'explanation']=sol
-        if ptype=='mock' and q.get('section'): x['subject']=q['section']
+        if ptype=='mock' and q.get('part'): x['subject']='Part A — Patrata (CDP & Pedagogy)' if q['part']=='A' else f"Part B — Chayan ({NAME[t['subject']]})"
         qs.append(x); ak.append({'q':i,'answer':a,'subject':x.get('subject')})
     th,te=(t.get('title_hi') or '').strip(),(t.get('title_en') or '').strip()
     nm=NAME[t['subject']]
