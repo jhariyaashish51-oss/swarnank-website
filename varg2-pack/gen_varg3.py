@@ -27,13 +27,17 @@ def conv(t):
     if mock:
         n=int(re.findall(r'\d+',te or th)[0]); pt='mock'; subj=nm
         title=f"Varg-3 · Full Mock Test {n:02d}" if nm is None else f"Varg-3 {nm} · Full Mock Test {n:02d}"
+    elif t['kind']=='sectional':
+        n=int(re.findall(r'\d+',th)[0]); pt='sectional'; subj=nm
+        rng=th.split(':',1)[1].strip() if ':' in th else ''
+        title=f"Varg-3 {nm} · Sectional Test {n:02d}"+(f" ({rng})" if rng else '')
     else:
         title=f"Varg-3 {nm} · {th}"+(f" ({te})" if te and te!=th else ''); pt='topic'; subj=nm
     return {'title':title[:200],'paper_type':pt,'subject':subj,'stage':None,'duration_minutes':int(t.get('duration_minutes') or 30),
             'marks_per_question':t.get('marks_per_question') or 1,'negative_marks':t.get('negative_marking') or 0,'questions':qs,'answer_key':ak}
 tests=[json.load(open(os.path.join(d,f))) for f in sorted(os.listdir(d))]
 ORD=list(SUBJ)
-papers=[conv(t) for t in sorted(tests,key=lambda t:(t['kind']!='mock',ORD.index(t['subject']),t['order']))]
+papers=[conv(t) for t in sorted(tests,key=lambda t:({'mock':0,'sectional':1}.get(t['kind'],2),ORD.index(t['subject']),t['order']))]
 assert len({p['title'] for p in papers})==len(papers)
 series={'course_id':'fe85103a-c0df-4cdd-a8e2-ba73264ee84b','title':'MPESB Primary Teacher Varg 3 Test Series 2027'}
 path=f"{out}/07-varg3-primary-teacher.json"
