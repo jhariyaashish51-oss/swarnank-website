@@ -2,7 +2,7 @@ import json,os,sys,re,collections
 d,out=sys.argv[1],sys.argv[2]
 DEV=re.compile('[ऀ-ॿ]')
 SEC=[(20,'Child Development & Pedagogy'),(15,'Hindi'),(15,'English'),(15,'Mathematics'),(20,'EVS / Science'),(15,'Social Science')]
-SUBJ={'v3mock':None,'v3cdp':'Child Development & Pedagogy','v3hin':'Hindi','v3eng':'English','v3mat':'Mathematics','v3sci':'EVS / Science','v3sst':'Social Science'}
+SUBJ={'v3mock':None,'v3cdp':'Child Development & Pedagogy','v3hin':'Hindi','v3eng':'English','v3mat':'Mathematics','v3sci':'EVS / Science','v3sst':'Social Science','v3san':'Sanskrit'}
 def sec_of(i,sec=None):
     n=0
     for k,name in (sec or SEC):
