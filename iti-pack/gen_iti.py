@@ -6,6 +6,8 @@ SEC0=int(sys.argv[4]) if len(sys.argv)>4 else 1
 DEV=re.compile('[ऀ-ॿ]')
 GEN={'itogen01':'General Knowledge (India/World)','itogen02':'General Science','itogen03':'Computer Knowledge','itogen04':'Reasoning','itogen05':'Mathematics'}
 CFG={'itofit':('13-iti-fitter-new70.json','MPESB ITI Training Officer — Fitter Test Series 2027','Fitter','Fitter trade',21),
+     'itodsl':('15-iti-diesel-new39.json','MPESB ITI Training Officer — Diesel Mechanic Test Series 2027','Diesel Mechanic','Diesel Mechanic trade',21),
+     'itoelc':('16-iti-electrician-new39.json','MPESB ITI Training Officer — Electrician Test Series 2027','Electrician','Electrician trade',21),
      'itocopa':('14-iti-copa-new70.json','MPESB ITI Training Officer — COPA Test Series 2027','COPA','COPA trade',21)}
 tests=[json.load(open(os.path.join(d,f))) for f in sorted(os.listdir(d))]
 def conv(t,pt,title,stage,subj):
@@ -22,7 +24,9 @@ def conv(t,pt,title,stage,subj):
         qs.append(x); ak.append({'q':i,'answer':a,'subject':None})
     return {'title':title[:200],'paper_type':pt,'subject':subj,'stage':stage,'duration_minutes':int(t.get('duration_minutes') or 30),
             'marks_per_question':t.get('marks_per_question') or 1,'negative_marks':t.get('negative_marking') or 0,'questions':qs,'answer_key':ak}
+ONLY=os.environ.get('ITI_ONLY','').split(',') if os.environ.get('ITI_ONLY') else list(CFG)  # e.g. ITI_ONLY=itodsl,itoelc
 for sub,(fn,stitle,stage,trade,start) in CFG.items():
+    if sub not in ONLY: continue
     papers=[]
     mine=sorted([t for t in tests if t['subject']==sub],key=lambda t:({'subtopic':0,'sectional':1,'mock':2}[t['kind']],t['order']))
     for t in mine:
