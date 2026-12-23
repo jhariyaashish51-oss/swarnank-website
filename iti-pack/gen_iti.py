@@ -1,5 +1,8 @@
 import json,os,sys,re,collections
 d,out=sys.argv[1],sys.argv[2]
+# Agla pack: python3 gen_iti.py <tests_dir> <out_dir> <mock_start> <sectional_start>   (pehla pack: 21 aur 1; agla: 31 aur 5)
+MOCK0=int(sys.argv[3]) if len(sys.argv)>3 else 21
+SEC0=int(sys.argv[4]) if len(sys.argv)>4 else 1
 DEV=re.compile('[ऀ-ॿ]')
 GEN={'itogen01':'General Knowledge (India/World)','itogen02':'General Science','itogen03':'Computer Knowledge','itogen04':'Reasoning','itogen05':'Mathematics'}
 CFG={'itofit':('13-iti-fitter-new70.json','MPESB ITI Training Officer — Fitter Test Series 2027','Fitter','Fitter trade',21),
@@ -26,8 +29,8 @@ for sub,(fn,stitle,stage,trade,start) in CFG.items():
         th,te=t['title_hi'].strip(),(t.get('title_en') or '').strip(); n=int((re.findall(r'\d+',t['id'])[-1]))
         lab=th+(f" ({te})" if te and te!=th else '')
         if t['kind']=='subtopic': papers.append(conv(t,'topic',f"{trade} · {lab}",'Topic Practice',trade))
-        elif t['kind']=='sectional': papers.append(conv(t,'sectional',f"{trade} · Sectional Test {n:02d} (100 Q) — {th.split(':',1)[-1].strip()}"[:200],stage,f"Part B — {trade}"))
-        else: papers.append(conv(t,'mock',f"ITI Training Officer — Full paper: {trade} — Mock Test {start+n-1:02d}",stage,None))
+        elif t['kind']=='sectional': papers.append(conv(t,'sectional',f"{trade} · Sectional Test {SEC0+n-1:02d} (100 Q) — {th.split(':',1)[-1].strip()}"[:200],stage,f"Part B — {trade}"))
+        else: papers.append(conv(t,'mock',f"ITI Training Officer — Full paper: {trade} — Mock Test {MOCK0+n-1:02d}",stage,None))
     if sub=='itofit':
         pass
     for g in [t for t in tests if t['subject']=='itogen']:
