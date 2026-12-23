@@ -1,0 +1,162 @@
+# Political Science || राजनीति विज्ञान
+U: Unit 1: Political Theory and the State || इकाई 1: राजनीतिक सिद्धांत और राज्य
+- Political theory: meaning, definition, importance || राजनीतिक सिद्धांत (Political Theory): अर्थ, परिभाषा, महत्व
+- Political philosophy and theory || राजनीतिक दर्शन एवं सिद्धांत
+- Introduction to ideologies || विचारधाराओं का परिचय
+- State: meaning, definition, elements, importance || राज्य: अर्थ, परिभाषा, तत्व, महत्व
+- Theories of the origin of the state || राज्य की उत्पत्ति के सिद्धांत
+U: Unit 2: Core Concepts, Democracy and Diversity || इकाई 2: मूल अवधारणाएँ, लोकतंत्र और विविधता
+- Liberty || स्वतंत्रता
+- Equality || समानता
+- Social justice || सामाजिक न्याय
+- Rights || अधिकार
+- Democracy: meaning and features || लोकतंत्र: अर्थ और विशेषताएँ
+- Diversity: similarities, differences, divisions || विविधता (Diversity): समानताएँ, असमानताएँ, विभाजन
+- Harmony and conflict in diversity || विविधताओं में सामंजस्य और टकराव
+U: Unit 3: Constitution, Legislature and Federalism || इकाई 3: संविधान, विधायिका और संघवाद
+- Constitution: need, making, sources, features, Preamble || संविधान: आवश्यकता, निर्माण, स्रोत, विशेषताएँ, प्रस्तावना (Preamble)
+- Fundamental Rights and Duties, Directive Principles || मूल अधिकार (Fundamental Right) और कर्तव्य (Duty), नीति निदेशक तत्व (Directive Principles)
+- Amendment || संविधान संशोधन
+- Parliament, Speaker, legislative process || संसद, अध्यक्ष, विधायी प्रक्रिया
+- Legislative Assembly and Council || विधान सभा और विधान परिषद
+- Federalism and Centre-state relations || संघवाद और केंद्र-राज्य संबंध
+U: Unit 4: Executive, Judiciary and Local Government || इकाई 4: कार्यपालिका, न्यायपालिका और स्थानीय शासन
+- President: election, functions, powers || राष्ट्रपति: चुनाव, कार्य, शक्तियाँ
+- Prime Minister and Council of Ministers || प्रधानमंत्री और मंत्रिपरिषद
+- Governor, Chief Minister, State Council of Ministers || राज्यपाल (Governor), मुख्यमंत्री (Chief Minister), राज्य (State) मंत्रिपरिषद (Council of Ministers)
+- Supreme Court and High Courts || सर्वोच्च और उच्च न्यायालय
+- 73rd and 74th Amendments || 73वाँ और 74वाँ संशोधन
+- National and State Human Rights Commissions || राष्ट्रीय और राज्य मानव अधिकार आयोग
+U: Unit 5: Elections, Parties, Neighbours and Planning || इकाई 5: चुनाव, दल, पड़ोसी देश और नियोजन
+- Election Commission: formation, functions || निर्वाचन आयोग: गठन, कार्य
+- Election process, reforms, challenges, role of women || चुनाव प्रक्रिया, सुधार, चुनौतियाँ, महिलाओं की भूमिका
+- National and regional parties || राष्ट्रीय और क्षेत्रीय दल
+- Pressure and interest groups || दबाव समूह और हित समूह
+- India and neighbours; regional cooperation || भारत और पड़ोसी देश; क्षेत्रीय सहयोग
+- Five-Year Plans and NITI Aayog || पंचवर्षीय योजनाएँ और नीति आयोग
+# Geography || भूगोल
+U: Unit 6: India: Location and Physical Features || इकाई 6: भारत: स्थिति और भौतिक स्वरूप
+- Location, size, neighbouring countries || स्थिति, आकार, पड़ोसी देश
+- Origin of physical features || भौतिक स्वरूप की उत्पत्ति
+- The Himalayan ranges || हिमालय पर्वत शृंखला
+- The Northern Plains || उत्तरी मैदान
+- The Peninsular Plateau || प्रायद्वीपीय पठार
+- Indian desert, coastal plains, islands || भारतीय मरुस्थल, तटीय मैदान, द्वीप समूह
+U: Unit 7: Drainage and Climate || इकाई 7: अपवाह तंत्र और जलवायु
+- Basics of drainage || अपवाह की मूल बातें
+- Himalayan rivers: Indus, Ganga, Brahmaputra || हिमालयी नदियाँ: सिंधु, गंगा, ब्रह्मपुत्र
+- Peninsular rivers: Narmada, Tapi, Godavari, Mahanadi, Krishna, Kaveri || प्रायद्वीपीय नदियाँ: नर्मदा (Narmada), तापी (Tapi), गोदावरी (Godavari), महानदी (Mahanadi), कृष्णा (Krishna), कावेरी (Kaveri)
+- Lakes, importance of rivers, pollution || झीलें, नदियों का महत्व, प्रदूषण
+- Climatic controls || जलवायु के नियंत्रक
+- Monsoon: onset and withdrawal; seasons || मानसून: आगमन और वापसी; ऋतुएँ
+- Rainfall distribution; a unifying bond || वर्षा का वितरण; एकता का प्रतीक
+U: Unit 8: Vegetation, Wildlife and Population || इकाई 8: वनस्पति, वन्य जीव और जनसंख्या
+- Causes of diversity || विविधता के कारण
+- Types of vegetation and conservation || वनस्पति के प्रकार और संरक्षण
+- Wildlife and sanctuaries || वन्य जीव और अभयारण्य
+- Census; size, distribution, density || जनगणना; आकार, वितरण, घनत्व
+- Growth and change || वृद्धि और परिवर्तन
+- Age structure, sex ratio, literacy, occupation, health || आयु संरचना (Age Structure), लिंगानुपात (Sex Ratio), साक्षरता (Literacy), व्यवसाय, स्वास्थ्य
+- Adolescents and Population Policy 2000 || किशोर जनसंख्या और जनसंख्या नीति 2000
+U: Unit 9: Resources and Development || इकाई 9: संसाधन और विकास
+- Resource planning, conservation || संसाधन नियोजन, संरक्षण
+- Land use, degradation, soil types and erosion || भू-उपयोग, भूमि निम्नीकरण, मृदा वर्गीकरण और अपरदन
+- Forest and wildlife conservation, community || वन और वन्य जीव संरक्षण, समुदाय
+- Water scarcity, multipurpose projects, rainwater harvesting || जल दुर्लभता (Water Scarcity), बहुउद्देशीय परियोजनाएँ (Multipurpose Projects), वर्षा जल संग्रहण (Rainwater Harvesting)
+- Types of farming, crops, reforms, food security || कृषि के प्रकार, फसलें, सुधार, खाद्य सुरक्षा (Food Security)
+- Minerals: metallic, non-metallic || खनिज: धात्विक, अधात्विक
+- Conventional and non-conventional energy || परंपरागत और गैर-परंपरागत ऊर्जा
+U: Unit 10: Manufacturing Industries and Transport || इकाई 10: विनिर्माण उद्योग और परिवहन
+- Importance of manufacturing; location factors || विनिर्माण का महत्व; स्थान के कारक
+- Agro-based industries || कृषि आधारित उद्योग
+- Mineral-based industries, cement || खनिज आधारित उद्योग, सीमेंट
+- Transport || परिवहन
+- Industrial pollution || औद्योगिक प्रदूषण
+- Environmental degradation: causes and remedies || पर्यावरण निम्नीकरण के कारण और उपाय
+# History || इतिहास
+U: Unit 11: Sources of History, Prehistory and Harappa || इकाई 11: इतिहास के स्रोत, प्रागैतिहास और हड़प्पा
+- Meaning of history || इतिहास का अर्थ
+- Sources: archaeological, literary, travellers, inscriptions, coins || प्राचीन इतिहास के स्रोत: पुरातात्विक, साहित्यिक, विदेशी यात्री, अभिलेख (Inscription), सिक्के (Coins)
+- Hunter-gatherers; Paleolithic Age || शिकारी और भोजन-संग्राहक; पुरापाषाण काल
+- Mesolithic and Neolithic || मध्यपाषाण और नवपाषाण
+- Chalcolithic culture || ताम्रपाषाण संस्कृति
+- Harappan civilisation || हड़प्पा सभ्यता
+U: Unit 12: Vedic Age to the Rajputs || इकाई 12: वैदिक काल से राजपूतों तक
+- Vedic era || वैदिक युग
+- Buddhist, Jain, Vaishnava, Shaiva ideas || बौद्ध, जैन, वैष्णव, शैव विचार
+- Sixteen Mahajanapadas; Haryanka, Shishunaga || सोलह महाजनपद; हर्यंक, शिशुनाग
+- Maurya || मौर्य
+- Shunga, Shaka, Satavahana, Kushana || शुंग, शक, सातवाहन, कुषाण
+- Gupta and Vardhana || गुप्त और वर्धन
+- Chera, Chola, Pandya, Chalukya, Pallava || चेर, चोल, पांड्य, चालुक्य, पल्लव
+- Rajput states; Muslim invasions || राजपूत राज्य; मुस्लिम आक्रमण
+U: Unit 13: Medieval India || इकाई 13: मध्यकालीन भारत
+- Sources of medieval history || मध्यकालीन इतिहास के स्रोत
+- Delhi Sultanate || दिल्ली सल्तनत
+- Vijayanagara and Bahmani || विजयनगर और बहमनी
+- Mughal Empire || मुगल साम्राज्य
+- Rise of the Marathas || मराठों का उदय
+- Bhakti and Sufi movements || भक्ति और सूफ़ी आंदोलन
+- Sikhism || सिख धर्म
+U: Unit 14: Modern India || इकाई 14: आधुनिक भारत
+- Sources; arrival of Europeans || आधुनिक इतिहास के स्रोत; यूरोपीय आगमन
+- British conquest and wars || ब्रिटिश शासन की स्थापना और युद्ध
+- Policies, economic and administrative structure || नीतियाँ, आर्थिक और प्रशासनिक ढाँचा
+- Renaissance, reform, science, literature and art || पुनर्जागरण (Renaissance), सुधार, विज्ञान, साहित्य और कला
+- 1857; tribal and peasant movements || 1857; जनजातीय और किसान आंदोलन
+- Congress, revolutionaries || कांग्रेस, क्रांतिकारी
+- Gandhian age; Partition and freedom || गांधी युग; विभाजन और स्वतंत्रता
+- Constitutional development || संवैधानिक विकास
+U: Unit 15: World History || इकाई 15: विश्व इतिहास
+- Industrialisation || औद्योगीकरण
+- French Revolution || फ्रांसीसी क्रांति
+- Unification of Italy and Germany || इटली और जर्मनी का एकीकरण
+- Socialism in Europe; Russian Revolution || यूरोप में समाजवाद; रूसी क्रांति
+- First World War; League of Nations || प्रथम विश्व युद्ध; राष्ट्र संघ
+- Depression of 1929; Fascism and Nazism || 1929 की मंदी; फ़ासीवाद और नाज़ीवाद
+- Second World War; United Nations || द्वितीय विश्व युद्ध; संयुक्त राष्ट्र
+- Globalisation || वैश्वीकरण
+# Economics || अर्थशास्त्र
+U: Unit 16: Indian Economy 1947-2020 || इकाई 16: भारतीय अर्थव्यवस्था 1947-2020
+- Economy: meaning, types, features || अर्थव्यवस्था: अर्थ, प्रकार, विशेषताएँ
+- Agriculture: traditional, green, organic || कृषि विकास: परंपरागत, हरित, जैविक
+- Industrial growth, policy of 1991; business forms || औद्योगिक विकास, 1991 की नीति; व्यवसाय के रूप
+- International trade || अंतरराष्ट्रीय व्यापार
+- Rural development, employment, human capital || ग्रामीण विकास, रोज़गार, मानव पूँजी
+- Education, health, food security, consumer protection || शिक्षा, स्वास्थ्य, खाद्य सुरक्षा (Food Security), उपभोक्ता (Consumer) संरक्षण
+- Economic growth of Madhya Pradesh; plans || मध्य प्रदेश का आर्थिक विकास; योजनाएँ
+U: Unit 17: National Income and Public Finance || इकाई 17: राष्ट्रीय आय और लोक वित्त
+- Primary, secondary, tertiary sectors and their share || प्राथमिक, द्वितीयक, तृतीयक क्षेत्र (Tertiary Sector) और उनका भाग
+- National income: meaning, concepts, measurement || राष्ट्रीय आय: अर्थ, अवधारणाएँ, मापन
+- Public finance, types of budget || लोक वित्त, बजट के प्रकार
+- Types of tax; GST || कर के प्रकार; GST
+- Types of expenditure || व्यय के प्रकार
+- Open and closed economy || खुली और बंद अर्थव्यवस्था
+- Sustainable development, environment || सतत विकास, पर्यावरण संरक्षण
+U: Unit 18: Money and Banking || इकाई 18: मुद्रा और बैंकिंग
+- Exchange: barter and money || विनिमय: वस्तु विनिमय और मुद्रा
+- Money: meaning, types, functions, importance, evils || मुद्रा: अर्थ, प्रकार, कार्य, महत्व, दोष
+- Supply of money || मुद्रा की पूर्ति
+- Commercial banks || वाणिज्यिक बैंक
+- Central bank || केंद्रीय बैंक
+- NABARD, NBFCs || नाबार्ड, गैर-बैंकिंग वित्तीय कंपनियाँ
+- Determination of foreign exchange rate || विदेशी विनिमय दर का निर्धारण
+- International Monetary Fund || अंतरराष्ट्रीय मुद्रा कोष
+U: Unit 19: Demand, Supply and Market || इकाई 19: माँग, पूर्ति और बाज़ार
+- Utility: cardinal, diminishing marginal utility || उपयोगिता (Utility): गणनावाचक (Cardinal), सीमांत उपयोगिता (Marginal Utility) ह्रास
+- Ordinal: indifference curves || क्रमवाचक: उदासीनता वक्र
+- Law of demand, assumptions, exceptions, Giffen; substitutes, complements || माँग का नियम (Law of Demand), मान्यताएँ, अपवाद, गिफ़िन; स्थानापन्न (Substitutes), पूरक (Complements)
+- Elasticity: price, income, cross || माँग की लोच: मूल्य, आय, आड़ी
+- Law and elasticity of supply || पूर्ति का नियम और लोच
+- Production function, variable proportions, returns to scale || उत्पादन फलन (Production Function), परिवर्ती अनुपात, पैमाने का प्रतिफल (Returns to Scale)
+- Cost and revenue || लागत और आगम
+- Markets and price determination || बाज़ार और मूल्य निर्धारण
+U: Unit 20: Statistics || इकाई 20: सांख्यिकी
+- Statistics: meaning, functions, uses || सांख्यिकी: अर्थ, कार्य, उपयोग
+- Collection, organisation, presentation of data || समंकों का संकलन, संगठन, प्रस्तुतीकरण
+- Mean, median, mode || माध्य, माध्यिका, बहुलक
+- Range, quartile, mean and standard deviation || परास, चतुर्थक विचलन, माध्य विचलन, मानक विचलन
+- Correlation: Karl Pearson, Spearman || सहसंबंध: कार्ल पियर्सन, स्पीयरमैन
+- Index numbers: CPI, WPI, HDI, IIP || सूचकांक (Index Number): CPI, WPI, HDI, IIP
+# Appendix || परिशिष्ट
+U: Additional exam facts (pedagogy, Madhya Pradesh, mixed) || अतिरिक्त परीक्षा-तथ्य (शिक्षणशास्त्र, मध्यप्रदेश, मिश्रित)
