@@ -42,7 +42,16 @@ def conv(t,lang=None):
 tests=[json.load(open(os.path.join(d,f))) for f in sorted(os.listdir(d))]
 ORD=list(SUBJ)
 srt=sorted(tests,key=lambda t:({'mock':0,'sectional':1}.get(t['kind'],2),ORD.index(t['subject']),t['order']))
-papers=[conv(t,l) for t in srt for l in ([None,'sanskrit'] if t.get('lang_options') else [None])]
+papers=[]
+for t in srt:
+    e=conv(t,None)
+    if t.get('lang_options'):
+        sk=conv(t,'sanskrit')
+        alt=[a for a,b in zip(sk['questions'],e['questions']) if a!=b]
+        assert len(alt)==15 and len(sk['questions'])==len(e['questions'])==100,t['id']
+        # One paper; the student picks English or Sanskrit for these questions on the start screen.
+        e['lang_options']=[{'lang':'sanskrit','label':'Sanskrit','label_hi':'संस्कृत','base_label':'English','base_label_hi':'अंग्रेज़ी','questions':alt}]
+    papers.append(e)
 assert len({p['title'] for p in papers})==len(papers)
 series={'course_id':'fe85103a-c0df-4cdd-a8e2-ba73264ee84b','title':'MPESB Primary Teacher Varg 3 Test Series 2027'}
 path=f"{out}/07-varg3-primary-teacher.json"
